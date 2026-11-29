@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 59321,
-      "priceFormatted": "$59,321",
-      "change24h": -0.79,
-      "changeFormatted": "-0.79%",
-      "marketCap": 1193414019030.42,
+      "price": 59976,
+      "priceFormatted": "$59,976",
+      "change24h": 0.97,
+      "changeFormatted": "+0.97%",
+      "marketCap": 1206598258030.3037,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 59321,
-      "priceFormatted": "$59,321",
-      "change24h": -0.79,
-      "changeFormatted": "-0.79%",
-      "marketCap": 1193414019030.42,
+      "price": 59976,
+      "priceFormatted": "$59,976",
+      "change24h": 0.97,
+      "changeFormatted": "+0.97%",
+      "marketCap": 1206598258030.3037,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1647.09,
-      "priceFormatted": "$1,647",
-      "change24h": -0.66,
-      "changeFormatted": "-0.66%",
-      "marketCap": 201377529811.852,
+      "price": 1661.59,
+      "priceFormatted": "$1,662",
+      "change24h": 0.84,
+      "changeFormatted": "+0.84%",
+      "marketCap": 203160832973.29584,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 70.65,
-      "priceFormatted": "$70.65",
-      "change24h": -0.8,
-      "changeFormatted": "-0.80%",
-      "marketCap": 41860254823.116905,
+      "price": 72.06,
+      "priceFormatted": "$72.06",
+      "change24h": 2.3,
+      "changeFormatted": "+2.30%",
+      "marketCap": 42693306072.55459,
       "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 2032165462990.8086,
-      "totalMarketCapFormatted": "$2.03T",
-      "btcDominance": "58.5",
+      "totalMarketCap": 2055210839950.8696,
+      "totalMarketCapFormatted": "$2.06T",
+      "btcDominance": "58.6",
       "ethDominance": "9.9",
-      "marketCapChange24h": "-4.56"
+      "marketCapChange24h": "-3.22"
     }
   },
   "alerts": [
@@ -85,8 +85,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-11-29T08:00:10.459Z",
-    "updatedAt": "29/11/2026, 05:00:10",
+    "timestamp": "2026-11-29T16:44:12.816Z",
+    "updatedAt": "29/11/2026, 13:44:12",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
