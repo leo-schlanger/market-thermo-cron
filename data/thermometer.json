@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 43989,
-      "priceFormatted": "$43,989",
-      "change24h": -14.12,
-      "changeFormatted": "-14.12%",
-      "marketCap": 885054122776.7573,
+      "price": 43372,
+      "priceFormatted": "$43,372",
+      "change24h": -12.3,
+      "changeFormatted": "-12.30%",
+      "marketCap": 872647486869.9606,
       "sentiment": "BEARISH"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 43989,
-      "priceFormatted": "$43,989",
-      "change24h": -14.12,
-      "changeFormatted": "-14.12%",
-      "marketCap": 885054122776.7573,
+      "price": 43372,
+      "priceFormatted": "$43,372",
+      "change24h": -12.3,
+      "changeFormatted": "-12.30%",
+      "marketCap": 872647486869.9606,
       "sentiment": "BEARISH"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1401.48,
-      "priceFormatted": "$1,401",
-      "change24h": -10.56,
-      "changeFormatted": "-10.56%",
-      "marketCap": 171369943987.05136,
+      "price": 1318.8,
+      "priceFormatted": "$1,319",
+      "change24h": -15.19,
+      "changeFormatted": "-15.19%",
+      "marketCap": 161232519315.98407,
       "sentiment": "BEARISH"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 56.76,
-      "priceFormatted": "$56.76",
-      "change24h": -15.25,
-      "changeFormatted": "-15.25%",
-      "marketCap": 33658332553.21069,
+      "price": 55.96,
+      "priceFormatted": "$55.96",
+      "change24h": -11.15,
+      "changeFormatted": "-11.15%",
+      "marketCap": 33186810699.63039,
       "sentiment": "BEARISH"
     },
     "global": {
-      "totalMarketCap": 1674966713025.7747,
-      "totalMarketCapFormatted": "$1.67T",
+      "totalMarketCap": 1625508757485.5447,
+      "totalMarketCapFormatted": "$1.63T",
       "btcDominance": "53.1",
-      "ethDominance": "10.3",
-      "marketCapChange24h": "-13.29"
+      "ethDominance": "9.8",
+      "marketCapChange24h": "-12.30"
     }
   },
   "alerts": [
@@ -87,7 +87,7 @@
       "level": "warning",
       "type": "btc_volatility",
       "title": "High BTC Volatility",
-      "message": "Bitcoin down 14.1% in 24h."
+      "message": "Bitcoin down 12.3% in 24h."
     },
     {
       "level": "warning",
@@ -97,8 +97,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-05T11:15:02.731Z",
-    "updatedAt": "05/12/2026, 08:15:02",
+    "timestamp": "2026-12-05T19:35:06.966Z",
+    "updatedAt": "05/12/2026, 16:35:06",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
