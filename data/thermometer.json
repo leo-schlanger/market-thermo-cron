@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 44025,
-      "priceFormatted": "$44,025",
-      "change24h": -1.17,
-      "changeFormatted": "-1.17%",
-      "marketCap": 885660130200.5667,
-      "sentiment": "NEUTRAL"
+      "price": 46366,
+      "priceFormatted": "$46,366",
+      "change24h": 5.55,
+      "changeFormatted": "+5.55%",
+      "marketCap": 932708691883.0413,
+      "sentiment": "BULLISH"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 44025,
-      "priceFormatted": "$44,025",
-      "change24h": -1.17,
-      "changeFormatted": "-1.17%",
-      "marketCap": 885660130200.5667,
-      "sentiment": "NEUTRAL"
+      "price": 46366,
+      "priceFormatted": "$46,366",
+      "change24h": 5.55,
+      "changeFormatted": "+5.55%",
+      "marketCap": 932708691883.0413,
+      "sentiment": "BULLISH"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1395.84,
-      "priceFormatted": "$1,396",
-      "change24h": 0.38,
-      "changeFormatted": "+0.38%",
-      "marketCap": 170678043925.4817,
-      "sentiment": "NEUTRAL"
+      "price": 1443.14,
+      "priceFormatted": "$1,443",
+      "change24h": 7.94,
+      "changeFormatted": "+7.94%",
+      "marketCap": 176534662023.05612,
+      "sentiment": "BULLISH"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 58.88,
-      "priceFormatted": "$58.88",
-      "change24h": 3.5,
-      "changeFormatted": "+3.50%",
-      "marketCap": 34909250540.181145,
+      "price": 61.86,
+      "priceFormatted": "$61.86",
+      "change24h": 9.12,
+      "changeFormatted": "+9.12%",
+      "marketCap": 36685990937.78976,
       "sentiment": "BULLISH"
     },
     "global": {
-      "totalMarketCap": 1642445213545.8481,
-      "totalMarketCapFormatted": "$1.64T",
-      "btcDominance": "53.9",
-      "ethDominance": "10.4",
-      "marketCapChange24h": "-4.27"
+      "totalMarketCap": 1709616860892.5825,
+      "totalMarketCapFormatted": "$1.71T",
+      "btcDominance": "54.6",
+      "ethDominance": "10.3",
+      "marketCapChange24h": "-0.40"
     }
   },
   "alerts": [
@@ -91,8 +91,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-06T09:31:04.189Z",
-    "updatedAt": "06/12/2026, 06:31:04",
+    "timestamp": "2026-12-06T18:19:23.889Z",
+    "updatedAt": "06/12/2026, 15:19:23",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
