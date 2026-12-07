@@ -1,7 +1,7 @@
 {
   "dashboard": {
     "fearGreed": {
-      "value": 8,
+      "value": 6,
       "classification": "Extreme Fear",
       "signal": "BUY"
     },
@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 46366,
-      "priceFormatted": "$46,366",
-      "change24h": 5.55,
-      "changeFormatted": "+5.55%",
-      "marketCap": 932708691883.0413,
+      "price": 46494,
+      "priceFormatted": "$46,494",
+      "change24h": 7.79,
+      "changeFormatted": "+7.79%",
+      "marketCap": 935176185367.1162,
       "sentiment": "BULLISH"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 46366,
-      "priceFormatted": "$46,366",
-      "change24h": 5.55,
-      "changeFormatted": "+5.55%",
-      "marketCap": 932708691883.0413,
+      "price": 46494,
+      "priceFormatted": "$46,494",
+      "change24h": 7.79,
+      "changeFormatted": "+7.79%",
+      "marketCap": 935176185367.1162,
       "sentiment": "BULLISH"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1443.14,
-      "priceFormatted": "$1,443",
-      "change24h": 7.94,
-      "changeFormatted": "+7.94%",
-      "marketCap": 176534662023.05612,
+      "price": 1431.69,
+      "priceFormatted": "$1,432",
+      "change24h": 7.2,
+      "changeFormatted": "+7.20%",
+      "marketCap": 175112639799.8845,
       "sentiment": "BULLISH"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 61.86,
-      "priceFormatted": "$61.86",
-      "change24h": 9.12,
-      "changeFormatted": "+9.12%",
-      "marketCap": 36685990937.78976,
+      "price": 61.16,
+      "priceFormatted": "$61.16",
+      "change24h": 6.72,
+      "changeFormatted": "+6.72%",
+      "marketCap": 36300229443.197845,
       "sentiment": "BULLISH"
     },
     "global": {
-      "totalMarketCap": 1709616860892.5825,
-      "totalMarketCapFormatted": "$1.71T",
-      "btcDominance": "54.6",
-      "ethDominance": "10.3",
-      "marketCapChange24h": "-0.40"
+      "totalMarketCap": 1736918032226.564,
+      "totalMarketCapFormatted": "$1.74T",
+      "btcDominance": "53.8",
+      "ethDominance": "10.1",
+      "marketCapChange24h": "2.88"
     }
   },
   "alerts": [
@@ -81,7 +81,7 @@
       "level": "critical",
       "type": "fear_greed",
       "title": "Extreme Fear",
-      "message": "Fear & Greed at 8. Historically precedes reversals."
+      "message": "Fear & Greed at 6. Historically precedes reversals."
     },
     {
       "level": "warning",
@@ -91,8 +91,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-06T18:19:23.889Z",
-    "updatedAt": "06/12/2026, 15:19:23",
+    "timestamp": "2026-12-07T00:43:26.213Z",
+    "updatedAt": "06/12/2026, 21:43:26",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
