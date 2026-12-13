@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 47603,
-      "priceFormatted": "$47,603",
-      "change24h": 1.65,
-      "changeFormatted": "+1.65%",
-      "marketCap": 957896230178.7037,
+      "price": 47812,
+      "priceFormatted": "$47,812",
+      "change24h": 0.9,
+      "changeFormatted": "+0.90%",
+      "marketCap": 962287569593.7551,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 47603,
-      "priceFormatted": "$47,603",
-      "change24h": 1.65,
-      "changeFormatted": "+1.65%",
-      "marketCap": 957896230178.7037,
+      "price": 47812,
+      "priceFormatted": "$47,812",
+      "change24h": 0.9,
+      "changeFormatted": "+0.90%",
+      "marketCap": 962287569593.7551,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1461.55,
-      "priceFormatted": "$1,462",
-      "change24h": 0.6,
-      "changeFormatted": "+0.60%",
-      "marketCap": 178735393526.38132,
+      "price": 1465.22,
+      "priceFormatted": "$1,465",
+      "change24h": 0.64,
+      "changeFormatted": "+0.64%",
+      "marketCap": 179195368839.44635,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 57.73,
-      "priceFormatted": "$57.73",
-      "change24h": 0.79,
-      "changeFormatted": "+0.79%",
-      "marketCap": 34302294647.021034,
+      "price": 57.35,
+      "priceFormatted": "$57.35",
+      "change24h": -0.43,
+      "changeFormatted": "-0.43%",
+      "marketCap": 34089443775.4018,
       "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 1761008261914.9111,
-      "totalMarketCapFormatted": "$1.76T",
+      "totalMarketCap": 1765472034935.7576,
+      "totalMarketCapFormatted": "$1.77T",
       "btcDominance": "54.4",
       "ethDominance": "10.1",
-      "marketCapChange24h": "0.51"
+      "marketCapChange24h": "-1.88"
     }
   },
   "alerts": [
@@ -85,8 +85,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-12T09:57:13.173Z",
-    "updatedAt": "12/12/2026, 06:57:13",
+    "timestamp": "2026-12-13T01:41:06.954Z",
+    "updatedAt": "12/12/2026, 22:41:06",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
