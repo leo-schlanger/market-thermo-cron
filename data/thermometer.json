@@ -24,56 +24,56 @@
       "source": "FRED"
     },
     "treasury10y": {
-      "value": 4.84,
-      "valueFormatted": "4.84%",
+      "value": 4.9,
+      "valueFormatted": "4.90%",
       "zone": "ELEVATED",
       "source": "FRED"
     },
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 46097,
-      "priceFormatted": "$46,097",
-      "change24h": 5.85,
-      "changeFormatted": "+5.85%",
-      "marketCap": 927640706536.2766,
+      "price": 45465,
+      "priceFormatted": "$45,465",
+      "change24h": 3.39,
+      "changeFormatted": "+3.39%",
+      "marketCap": 914950935916.3038,
       "sentiment": "BULLISH"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 46097,
-      "priceFormatted": "$46,097",
-      "change24h": 5.85,
-      "changeFormatted": "+5.85%",
-      "marketCap": 927640706536.2766,
+      "price": 45465,
+      "priceFormatted": "$45,465",
+      "change24h": 3.39,
+      "changeFormatted": "+3.39%",
+      "marketCap": 914950935916.3038,
       "sentiment": "BULLISH"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1489.42,
-      "priceFormatted": "$1,489",
-      "change24h": 10.85,
-      "changeFormatted": "+10.85%",
-      "marketCap": 182199368426.44965,
+      "price": 1464.71,
+      "priceFormatted": "$1,465",
+      "change24h": 8.08,
+      "changeFormatted": "+8.08%",
+      "marketCap": 179155785165.232,
       "sentiment": "BULLISH"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 57.95,
-      "priceFormatted": "$57.95",
-      "change24h": 7.77,
-      "changeFormatted": "+7.77%",
-      "marketCap": 34518361257.87,
+      "price": 57.08,
+      "priceFormatted": "$57.08",
+      "change24h": 5.03,
+      "changeFormatted": "+5.03%",
+      "marketCap": 33995390583.1452,
       "sentiment": "BULLISH"
     },
     "global": {
-      "totalMarketCap": 1740483979708.1504,
-      "totalMarketCapFormatted": "$1.74T",
-      "btcDominance": "53.4",
-      "ethDominance": "10.5",
-      "marketCapChange24h": "2.51"
+      "totalMarketCap": 1714743556597.9846,
+      "totalMarketCapFormatted": "$1.71T",
+      "btcDominance": "53.2",
+      "ethDominance": "10.4",
+      "marketCapChange24h": "0.42"
     }
   },
   "alerts": [
@@ -85,8 +85,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-17T19:25:26.191Z",
-    "updatedAt": "17/12/2026, 16:25:26",
+    "timestamp": "2026-12-17T23:10:55.590Z",
+    "updatedAt": "17/12/2026, 20:10:55",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
