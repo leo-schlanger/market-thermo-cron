@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 49048,
-      "priceFormatted": "$49,048",
-      "change24h": -2.02,
-      "changeFormatted": "-2.02%",
-      "marketCap": 986681372386.8861,
+      "price": 49338,
+      "priceFormatted": "$49,338",
+      "change24h": -0.57,
+      "changeFormatted": "-0.57%",
+      "marketCap": 993004917827.7739,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 49048,
-      "priceFormatted": "$49,048",
-      "change24h": -2.02,
-      "changeFormatted": "-2.02%",
-      "marketCap": 986681372386.8861,
+      "price": 49338,
+      "priceFormatted": "$49,338",
+      "change24h": -0.57,
+      "changeFormatted": "-0.57%",
+      "marketCap": 993004917827.7739,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1560.85,
-      "priceFormatted": "$1,561",
-      "change24h": -1.2,
-      "changeFormatted": "-1.20%",
-      "marketCap": 190911773506.2952,
+      "price": 1575.58,
+      "priceFormatted": "$1,576",
+      "change24h": -0.69,
+      "changeFormatted": "-0.69%",
+      "marketCap": 192762777485.4113,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 59.75,
-      "priceFormatted": "$59.75",
-      "change24h": -3.31,
-      "changeFormatted": "-3.31%",
-      "marketCap": 35661735459.60313,
-      "sentiment": "BEARISH"
+      "price": 60.15,
+      "priceFormatted": "$60.15",
+      "change24h": -2.31,
+      "changeFormatted": "-2.31%",
+      "marketCap": 35889727602.876785,
+      "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 1783202562103.892,
-      "totalMarketCapFormatted": "$1.78T",
-      "btcDominance": "55.3",
-      "ethDominance": "10.7",
-      "marketCapChange24h": "-5.42"
+      "totalMarketCap": 1821362649804.819,
+      "totalMarketCapFormatted": "$1.82T",
+      "btcDominance": "54.4",
+      "ethDominance": "10.6",
+      "marketCapChange24h": "-3.41"
     }
   },
   "alerts": [
@@ -91,8 +91,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-26T07:52:31.461Z",
-    "updatedAt": "26/12/2026, 04:52:31",
+    "timestamp": "2026-12-26T14:29:11.535Z",
+    "updatedAt": "26/12/2026, 11:29:11",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
