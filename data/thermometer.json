@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 50009,
-      "priceFormatted": "$50,009",
-      "change24h": 1.06,
-      "changeFormatted": "+1.06%",
-      "marketCap": 1006462744264.4972,
+      "price": 49048,
+      "priceFormatted": "$49,048",
+      "change24h": -2.02,
+      "changeFormatted": "-2.02%",
+      "marketCap": 986681372386.8861,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 50009,
-      "priceFormatted": "$50,009",
-      "change24h": 1.06,
-      "changeFormatted": "+1.06%",
-      "marketCap": 1006462744264.4972,
+      "price": 49048,
+      "priceFormatted": "$49,048",
+      "change24h": -2.02,
+      "changeFormatted": "-2.02%",
+      "marketCap": 986681372386.8861,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1591.2,
-      "priceFormatted": "$1,591",
-      "change24h": 1.6,
-      "changeFormatted": "+1.60%",
-      "marketCap": 194663568125.1632,
+      "price": 1560.85,
+      "priceFormatted": "$1,561",
+      "change24h": -1.2,
+      "changeFormatted": "-1.20%",
+      "marketCap": 190911773506.2952,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 61.44,
-      "priceFormatted": "$61.44",
-      "change24h": 0.09,
-      "changeFormatted": "+0.09%",
-      "marketCap": 36660315463.09559,
-      "sentiment": "NEUTRAL"
+      "price": 59.75,
+      "priceFormatted": "$59.75",
+      "change24h": -3.31,
+      "changeFormatted": "-3.31%",
+      "marketCap": 35661735459.60313,
+      "sentiment": "BEARISH"
     },
     "global": {
-      "totalMarketCap": 1843292943247.0532,
-      "totalMarketCapFormatted": "$1.84T",
-      "btcDominance": "54.6",
-      "ethDominance": "10.6",
-      "marketCapChange24h": "-1.62"
+      "totalMarketCap": 1783202562103.892,
+      "totalMarketCapFormatted": "$1.78T",
+      "btcDominance": "55.3",
+      "ethDominance": "10.7",
+      "marketCapChange24h": "-5.42"
     }
   },
   "alerts": [
@@ -91,8 +91,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-26T01:52:11.864Z",
-    "updatedAt": "25/12/2026, 22:52:11",
+    "timestamp": "2026-12-26T07:52:31.461Z",
+    "updatedAt": "26/12/2026, 04:52:31",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
