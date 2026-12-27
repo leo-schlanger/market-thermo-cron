@@ -1,7 +1,7 @@
 {
   "dashboard": {
     "fearGreed": {
-      "value": 15,
+      "value": 16,
       "classification": "Extreme Fear",
       "signal": "BUY"
     },
@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 49256,
-      "priceFormatted": "$49,256",
-      "change24h": -1.53,
-      "changeFormatted": "-1.53%",
-      "marketCap": 991441343460.2732,
+      "price": 49192,
+      "priceFormatted": "$49,192",
+      "change24h": -0.73,
+      "changeFormatted": "-0.73%",
+      "marketCap": 990402981355.8182,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 49256,
-      "priceFormatted": "$49,256",
-      "change24h": -1.53,
-      "changeFormatted": "-1.53%",
-      "marketCap": 991441343460.2732,
+      "price": 49192,
+      "priceFormatted": "$49,192",
+      "change24h": -0.73,
+      "changeFormatted": "-0.73%",
+      "marketCap": 990402981355.8182,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1574.82,
-      "priceFormatted": "$1,575",
-      "change24h": -1.08,
-      "changeFormatted": "-1.08%",
-      "marketCap": 192667064588.59027,
+      "price": 1575.85,
+      "priceFormatted": "$1,576",
+      "change24h": 0.18,
+      "changeFormatted": "+0.18%",
+      "marketCap": 193044533409.1629,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 59.95,
-      "priceFormatted": "$59.95",
-      "change24h": -2.49,
-      "changeFormatted": "-2.49%",
-      "marketCap": 35765880124.187454,
+      "price": 59.51,
+      "priceFormatted": "$59.51",
+      "change24h": -1.89,
+      "changeFormatted": "-1.89%",
+      "marketCap": 35657640595.861244,
       "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 1794344936353.0142,
+      "totalMarketCap": 1787428064416.7192,
       "totalMarketCapFormatted": "$1.79T",
       "btcDominance": "55.3",
       "ethDominance": "10.8",
-      "marketCapChange24h": "-5.29"
+      "marketCapChange24h": "-5.60"
     }
   },
   "alerts": [
@@ -81,7 +81,7 @@
       "level": "critical",
       "type": "fear_greed",
       "title": "Extreme Fear",
-      "message": "Fear & Greed at 15. Historically precedes reversals."
+      "message": "Fear & Greed at 16. Historically precedes reversals."
     },
     {
       "level": "warning",
@@ -91,8 +91,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-26T23:09:04.553Z",
-    "updatedAt": "26/12/2026, 20:09:04",
+    "timestamp": "2026-12-27T02:56:16.097Z",
+    "updatedAt": "26/12/2026, 23:56:16",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
