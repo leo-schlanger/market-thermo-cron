@@ -6,9 +6,9 @@
       "signal": "BUY"
     },
     "vix": {
-      "value": 14.82,
-      "zone": "LOW",
-      "signal": "COMPLACENCY",
+      "value": 15.43,
+      "zone": "NORMAL",
+      "signal": "NEUTRAL",
       "source": "FRED"
     },
     "dxy": {
@@ -19,8 +19,8 @@
       "source": "FRED"
     },
     "sp500": {
-      "value": 7430.93,
-      "valueFormatted": "$7,431",
+      "value": 7418.97,
+      "valueFormatted": "$7,419",
       "source": "FRED"
     },
     "treasury10y": {
@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 48627,
-      "priceFormatted": "$48,627",
-      "change24h": 0.77,
-      "changeFormatted": "+0.77%",
-      "marketCap": 978630102353.6432,
+      "price": 47901,
+      "priceFormatted": "$47,901",
+      "change24h": -1.34,
+      "changeFormatted": "-1.34%",
+      "marketCap": 963970193227.8326,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 48627,
-      "priceFormatted": "$48,627",
-      "change24h": 0.77,
-      "changeFormatted": "+0.77%",
-      "marketCap": 978630102353.6432,
+      "price": 47901,
+      "priceFormatted": "$47,901",
+      "change24h": -1.34,
+      "changeFormatted": "-1.34%",
+      "marketCap": 963970193227.8326,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1557.11,
-      "priceFormatted": "$1,557",
-      "change24h": 1.41,
-      "changeFormatted": "+1.41%",
-      "marketCap": 190502028417.0993,
+      "price": 1530.79,
+      "priceFormatted": "$1,531",
+      "change24h": -0.75,
+      "changeFormatted": "-0.75%",
+      "marketCap": 187287579231.3635,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 59.78,
-      "priceFormatted": "$59.78",
-      "change24h": 1.81,
-      "changeFormatted": "+1.81%",
-      "marketCap": 35680508274.96033,
+      "price": 58.94,
+      "priceFormatted": "$58.94",
+      "change24h": -0.23,
+      "changeFormatted": "-0.23%",
+      "marketCap": 35178315490.15265,
       "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 1768429240136.6487,
-      "totalMarketCapFormatted": "$1.77T",
-      "btcDominance": "55.2",
-      "ethDominance": "10.7",
-      "marketCapChange24h": "-2.13"
+      "totalMarketCap": 1775495645262.4438,
+      "totalMarketCapFormatted": "$1.78T",
+      "btcDominance": "54.2",
+      "ethDominance": "10.5",
+      "marketCapChange24h": "-3.63"
     }
   },
   "alerts": [
@@ -91,8 +91,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-29T10:07:05.919Z",
-    "updatedAt": "29/12/2026, 07:07:05",
+    "timestamp": "2026-12-29T18:19:40.464Z",
+    "updatedAt": "29/12/2026, 15:19:40",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
