@@ -6,7 +6,7 @@
       "signal": "BUY"
     },
     "vix": {
-      "value": 15.43,
+      "value": 15.55,
       "zone": "NORMAL",
       "signal": "NEUTRAL",
       "source": "FRED"
@@ -32,48 +32,48 @@
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 48622,
-      "priceFormatted": "$48,622",
-      "change24h": 0.64,
-      "changeFormatted": "+0.64%",
-      "marketCap": 978484386075.8875,
+      "price": 48238,
+      "priceFormatted": "$48,238",
+      "change24h": 0.66,
+      "changeFormatted": "+0.66%",
+      "marketCap": 970909696213.5302,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 48622,
-      "priceFormatted": "$48,622",
-      "change24h": 0.64,
-      "changeFormatted": "+0.64%",
-      "marketCap": 978484386075.8875,
+      "price": 48238,
+      "priceFormatted": "$48,238",
+      "change24h": 0.66,
+      "changeFormatted": "+0.66%",
+      "marketCap": 970909696213.5302,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1573.72,
-      "priceFormatted": "$1,574",
-      "change24h": 1.7,
-      "changeFormatted": "+1.70%",
-      "marketCap": 192550932683.93655,
+      "price": 1557.8,
+      "priceFormatted": "$1,558",
+      "change24h": 1.54,
+      "changeFormatted": "+1.54%",
+      "marketCap": 190685987547.5384,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 60.3,
-      "priceFormatted": "$60.30",
-      "change24h": 1.46,
-      "changeFormatted": "+1.46%",
-      "marketCap": 35987804405.40157,
+      "price": 58.74,
+      "priceFormatted": "$58.74",
+      "change24h": -0.35,
+      "changeFormatted": "-0.35%",
+      "marketCap": 35070669702.1789,
       "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 1769212138094.7202,
-      "totalMarketCapFormatted": "$1.77T",
-      "btcDominance": "55.1",
-      "ethDominance": "10.8",
-      "marketCapChange24h": "-3.60"
+      "totalMarketCap": 1787757924931.371,
+      "totalMarketCapFormatted": "$1.79T",
+      "btcDominance": "54.2",
+      "ethDominance": "10.6",
+      "marketCapChange24h": "-2.02"
     }
   },
   "alerts": [
@@ -91,8 +91,8 @@
     }
   ],
   "meta": {
-    "timestamp": "2026-12-30T12:21:37.897Z",
-    "updatedAt": "30/12/2026, 09:21:37",
+    "timestamp": "2026-12-30T20:49:36.565Z",
+    "updatedAt": "30/12/2026, 17:49:36",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
