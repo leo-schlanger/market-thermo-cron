@@ -24,56 +24,56 @@
       "source": "FRED"
     },
     "treasury10y": {
-      "value": 5.07,
-      "valueFormatted": "5.07%",
+      "value": 5.06,
+      "valueFormatted": "5.06%",
       "zone": "HIGH",
       "source": "FRED"
     },
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 50202,
-      "priceFormatted": "$50,202",
-      "change24h": 2.93,
-      "changeFormatted": "+2.93%",
-      "marketCap": 1010294593367.2941,
+      "price": 49409,
+      "priceFormatted": "$49,409",
+      "change24h": 0.98,
+      "changeFormatted": "+0.98%",
+      "marketCap": 994325383352.3214,
       "sentiment": "NEUTRAL"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 50202,
-      "priceFormatted": "$50,202",
-      "change24h": 2.93,
-      "changeFormatted": "+2.93%",
-      "marketCap": 1010294593367.2941,
+      "price": 49409,
+      "priceFormatted": "$49,409",
+      "change24h": 0.98,
+      "changeFormatted": "+0.98%",
+      "marketCap": 994325383352.3214,
       "sentiment": "NEUTRAL"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1621.43,
-      "priceFormatted": "$1,621",
-      "change24h": 2.99,
-      "changeFormatted": "+2.99%",
-      "marketCap": 198385857913.38742,
+      "price": 1595.28,
+      "priceFormatted": "$1,595",
+      "change24h": 1.59,
+      "changeFormatted": "+1.59%",
+      "marketCap": 195176711749.0676,
       "sentiment": "NEUTRAL"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 60.25,
-      "priceFormatted": "$60.25",
-      "change24h": 0.68,
-      "changeFormatted": "+0.68%",
-      "marketCap": 35963464349.477425,
+      "price": 59.99,
+      "priceFormatted": "$59.99",
+      "change24h": 1.17,
+      "changeFormatted": "+1.17%",
+      "marketCap": 35800314494.47024,
       "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 1836590324089.1033,
-      "totalMarketCapFormatted": "$1.84T",
-      "btcDominance": "54.7",
+      "totalMarketCap": 1823128020684.2092,
+      "totalMarketCapFormatted": "$1.82T",
+      "btcDominance": "54.5",
       "ethDominance": "10.7",
-      "marketCapChange24h": "-1.47"
+      "marketCapChange24h": "-0.99"
     }
   },
   "alerts": [
@@ -87,12 +87,12 @@
       "level": "warning",
       "type": "treasury_10y",
       "title": "High Treasury Yield",
-      "message": "10Y Treasury at 5.07%. Risk-off pressure on equities and crypto."
+      "message": "10Y Treasury at 5.06%. Risk-off pressure on equities and crypto."
     }
   ],
   "meta": {
-    "timestamp": "2026-12-31T15:48:48.327Z",
-    "updatedAt": "31/12/2026, 12:48:48",
+    "timestamp": "2026-12-31T21:36:06.768Z",
+    "updatedAt": "31/12/2026, 18:36:06",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
