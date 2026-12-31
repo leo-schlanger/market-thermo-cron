@@ -1,7 +1,7 @@
 {
   "dashboard": {
     "fearGreed": {
-      "value": 10,
+      "value": 19,
       "classification": "Extreme Fear",
       "signal": "BUY"
     },
@@ -24,56 +24,56 @@
       "source": "FRED"
     },
     "treasury10y": {
-      "value": 5.04,
-      "valueFormatted": "5.04%",
+      "value": 5.07,
+      "valueFormatted": "5.07%",
       "zone": "HIGH",
       "source": "FRED"
     },
     "gold": null,
     "bitcoin": {
       "symbol": "BTC",
-      "price": 48238,
-      "priceFormatted": "$48,238",
-      "change24h": 0.66,
-      "changeFormatted": "+0.66%",
-      "marketCap": 970909696213.5302,
-      "sentiment": "NEUTRAL"
+      "price": 50810,
+      "priceFormatted": "$50,810",
+      "change24h": 5.52,
+      "changeFormatted": "+5.52%",
+      "marketCap": 1022891275345.8258,
+      "sentiment": "BULLISH"
     }
   },
   "crypto": {
     "BTC": {
       "symbol": "BTC",
-      "price": 48238,
-      "priceFormatted": "$48,238",
-      "change24h": 0.66,
-      "changeFormatted": "+0.66%",
-      "marketCap": 970909696213.5302,
-      "sentiment": "NEUTRAL"
+      "price": 50810,
+      "priceFormatted": "$50,810",
+      "change24h": 5.52,
+      "changeFormatted": "+5.52%",
+      "marketCap": 1022891275345.8258,
+      "sentiment": "BULLISH"
     },
     "ETH": {
       "symbol": "ETH",
-      "price": 1557.8,
-      "priceFormatted": "$1,558",
-      "change24h": 1.54,
-      "changeFormatted": "+1.54%",
-      "marketCap": 190685987547.5384,
-      "sentiment": "NEUTRAL"
+      "price": 1622.79,
+      "priceFormatted": "$1,623",
+      "change24h": 5.24,
+      "changeFormatted": "+5.24%",
+      "marketCap": 198659235267.7496,
+      "sentiment": "BULLISH"
     },
     "SOL": {
       "symbol": "SOL",
-      "price": 58.74,
-      "priceFormatted": "$58.74",
-      "change24h": -0.35,
-      "changeFormatted": "-0.35%",
-      "marketCap": 35070669702.1789,
+      "price": 61.14,
+      "priceFormatted": "$61.14",
+      "change24h": 2.76,
+      "changeFormatted": "+2.76%",
+      "marketCap": 36500292847.30672,
       "sentiment": "NEUTRAL"
     },
     "global": {
-      "totalMarketCap": 1787757924931.371,
-      "totalMarketCapFormatted": "$1.79T",
-      "btcDominance": "54.2",
-      "ethDominance": "10.6",
-      "marketCapChange24h": "-2.02"
+      "totalMarketCap": 1854105429407.1401,
+      "totalMarketCapFormatted": "$1.85T",
+      "btcDominance": "55.0",
+      "ethDominance": "10.7",
+      "marketCapChange24h": "1.19"
     }
   },
   "alerts": [
@@ -81,18 +81,18 @@
       "level": "critical",
       "type": "fear_greed",
       "title": "Extreme Fear",
-      "message": "Fear & Greed at 10. Historically precedes reversals."
+      "message": "Fear & Greed at 19. Historically precedes reversals."
     },
     {
       "level": "warning",
       "type": "treasury_10y",
       "title": "High Treasury Yield",
-      "message": "10Y Treasury at 5.04%. Risk-off pressure on equities and crypto."
+      "message": "10Y Treasury at 5.07%. Risk-off pressure on equities and crypto."
     }
   ],
   "meta": {
-    "timestamp": "2026-12-30T20:49:36.565Z",
-    "updatedAt": "30/12/2026, 17:49:36",
+    "timestamp": "2026-12-31T00:44:00.671Z",
+    "updatedAt": "30/12/2026, 21:44:00",
     "source": "GitHub Actions Cron",
     "nextUpdate": "Every hour",
     "apis": {
